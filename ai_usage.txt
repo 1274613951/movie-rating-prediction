@@ -1,0 +1,17 @@
+Tool used: ChatGPT, Claude
+
+How I used it:
+I used ChatGPT to help me understand how to implement the Naive Bayes classifier and make my code cleaner. 
+It explained what each step in my train() function does, why Laplace smoothing matters, and how to handle user_age by turning it into age groups.
+
+I also asked for help writing simple versions of the predict() and evaluate() functions and making sure the output format matched the assignment (one prediction per line).
+
+For the report, I asked ChatGPT to help me organize the Feature Design and Implementation sections and make the writing clearer.
+
+Example prompts I used:
+- “Explain my train() function line by line.”
+- “How do I add user_age to my Naive Bayes model?”
+- “Why does accuracy drop when I add genres?”
+
+I edited all the code myself and ran all experiments (feature tests, accuracy comparison, etc.) on my own. 
+ChatGPT was mainly used for explanations, debugging help, and wording in the report.
